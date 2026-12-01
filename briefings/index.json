@@ -1,0 +1,13 @@
+{
+  "schema_version": 1,
+  "briefings": [
+    {
+      "kind": "weekly",
+      "briefing_date": "2026-11-30",
+      "period_start": "2026-11-23",
+      "period_end": "2026-11-27",
+      "observation_state": "PENDING_OR_EMPTY",
+      "path": "briefings/weekly/2026-11-30.json"
+    }
+  ]
+}
