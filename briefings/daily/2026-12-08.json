@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "kind": "daily",
+  "briefing_date": "2026-12-08",
+  "reference_date": "2026-12-07",
+  "score_state": "AVAILABLE",
+  "top5": {
+    "happy_score": [
+      {
+        "rank": 1,
+        "stock_code": "024950",
+        "stock_name": "삼천리자전거",
+        "score": 67.0
+      },
+      {
+        "rank": 2,
+        "stock_code": "071200",
+        "stock_name": "인피니트헬스케어",
+        "score": 66.0
+      },
+      {
+        "rank": 3,
+        "stock_code": "219130",
+        "stock_name": "타이거일렉",
+        "score": 63.0
+      },
+      {
+        "rank": 4,
+        "stock_code": "036800",
+        "stock_name": "나이스정보통신",
+        "score": 61.0
+      },
+      {
+        "rank": 5,
+        "stock_code": "064400",
+        "stock_name": "LG씨엔에스",
+        "score": 61.0
+      }
+    ],
+    "observation": [
+      {
+        "rank": 1,
+        "stock_code": "053800",
+        "stock_name": "안랩",
+        "score": 58.0
+      },
+      {
+        "rank": 2,
+        "stock_code": "131090",
+        "stock_name": "시큐브",
+        "score": 51.0
+      },
+      {
+        "rank": 3,
+        "stock_code": "012630",
+        "stock_name": "HDC",
+        "score": 51.0
+      },
+      {
+        "rank": 4,
+        "stock_code": "067920",
+        "stock_name": "이글루",
+        "score": 49.0
+      },
+      {
+        "rank": 5,
+        "stock_code": "333050",
+        "stock_name": "이노테나",
+        "score": 48.0
+      }
+    ],
+    "rising": [
+      {
+        "rank": 1,
+        "stock_code": "456010",
+        "stock_name": "아이씨티케이",
+        "score": 35.0,
+        "previous_score": 20.0,
+        "score_change": 15.0
+      },
+      {
+        "rank": 2,
+        "stock_code": "059210",
+        "stock_name": "메타바이오메드",
+        "score": 40.0,
+        "previous_score": 28.0,
+        "score_change": 12.0
+      },
+      {
+        "rank": 3,
+        "stock_code": "007770",
+        "stock_name": "한일화학",
+        "score": 38.0,
+        "previous_score": 27.0,
+        "score_change": 11.0
+      },
+      {
+        "rank": 4,
+        "stock_code": "394800",
+        "stock_name": "쓰리빌리언",
+        "score": 36.0,
+        "previous_score": 26.0,
+        "score_change": 10.0
+      },
+      {
+        "rank": 5,
+        "stock_code": "194370",
+        "stock_name": "제이에스코퍼레이션",
+        "score": 51.0,
+        "previous_score": 42.0,
+        "score_change": 9.0
+      }
+    ],
+    "falling": [
+      {
+        "rank": 1,
+        "stock_code": "064850",
+        "stock_name": "에프앤가이드",
+        "score": 41.0,
+        "previous_score": 56.0,
+        "score_change": -15.0
+      },
+      {
+        "rank": 2,
+        "stock_code": "093640",
+        "stock_name": "케이알엠",
+        "score": 12.0,
+        "previous_score": 25.0,
+        "score_change": -13.0
+      },
+      {
+        "rank": 3,
+        "stock_code": "398120",
+        "stock_name": "에스지헬스케어",
+        "score": 16.0,
+        "previous_score": 28.0,
+        "score_change": -12.0
+      },
+      {
+        "rank": 4,
+        "stock_code": "193250",
+        "stock_name": "링크드",
+        "score": 14.0,
+        "previous_score": 26.0,
+        "score_change": -12.0
+      },
+      {
+        "rank": 5,
+        "stock_code": "387570",
+        "stock_name": "파인메딕스",
+        "score": 12.0,
+        "previous_score": 24.0,
+        "score_change": -12.0
+      }
+    ]
+  },
+  "body_html": "☀️ <b>2026. 12. 08.(화) 모닝 브리핑</b>\n\n<i>📅 기준: 2026. 12. 07.(월) 장 마감</i>\n\n─────────────\n\n㉿ <b>전일 국내시장</b>\n\n◦ <b>KOSPI</b>\n  - 지수 5,223.94p <b>▾</b>17.61p (-0.34%)\n  - 거래대금 156,483억원 <b>▾</b> 103,974억원 (-39.9%)\n\n◦ <b>KOSDAQ</b>\n  - 지수 707.27p <b>▾</b>4.12p (-0.58%)\n  - 거래대금 72,203억원 <b>▾</b> 21,235억원 (-22.7%)\n\n👥 <b>전일 수급</b>\n\n◦ <b>KOSPI</b>\n  - 외국인 -5,946억원\n  - 기관·법인 +5,865억원\n  - 개인 +81억원\n\n◦ <b>KOSDAQ</b>\n  - 외국인 -909억원\n  - 기관·법인 -1,471억원\n  - 개인 +2,380억원\n\n🌎 <b>밤사이 미국시장</b>\n\n◦ S&P 500 7,222.54p <b>▾</b>74.53p (-1.02%) [기준 2026-12-07]\n◦ NASDAQ 23,826.04p <b>▾</b>360.74p (-1.49%) [기준 2026-12-07]\n◦ DOW 50,420.61p <b>▾</b>340.18p (-0.67%) [기준 2026-12-07]\n◦ SOX 8,991.85p <b>▾</b>370.63p (-3.96%) [기준 2026-12-07]\n\n💵 환율\n\n◦ USD/KRW 1,313.00원 <b>▾</b>8.00원 (-0.61%) [기준 2026-12-07]\n\n🔎 <b>체크포인트</b>\n\n◦ KOSPI 거래대금이 직전 거래일보다 39.9% 감소했습니다.\n◦ KOSDAQ가 0.58% 하락했습니다. 거래대금은 전일 대비 22.7% 감소했습니다.\n◦ KOSPI 수급에서는 외국인은 순매도, 기관·법인은 순매수를 기록했습니다.\n\n💯 <b>Happy Score</b>\n\n🏆 <b>TOP5</b>\n① 삼천리자전거 67점 (가격 부담 완화 / 외국인 수급 확인)\n② 인피니트헬스케어 66점 (재무 안정성 양호 / 외국인 수급 확인)\n③ 타이거일렉 63점 (가격 부담 완화 / 외국인 수급 확인)\n④ 나이스정보통신 61점 (외국인 수급 양호 / 재무 안정성 확인)\n⑤ LG씨엔에스 61점 (가격 부담 완화 / 외국인 수급 확인)\n\n🟥 상승 TOP5\n① 아이씨티케이 20 → 35 (+15) (수급 +10 · 가격 +5 · 외국인 수급 개선)\n② 메타바이오메드 28 → 40 (+12) (기술 +12 · 이동평균 정렬 개선)\n③ 한일화학 27 → 38 (+11) (기술 +6 · 가격 +5 · 이동평균 정렬 개선)\n④ 쓰리빌리언 26 → 36 (+10) (기술 +10 · 이동평균 정렬 개선)\n⑤ 제이에스코퍼레이션 42 → 51 (+9) (기술 +9 · 이동평균 정렬 개선)\n\n🟦 하락 TOP5\n① 에프앤가이드 56 → 41 (-15) (수급 -10 · 가격 -5 · 기관 수급 약화)\n② 케이알엠 25 → 12 (-13) (기술 -8 · 가격 -5 · 이동평균 정렬 약화)\n③ 에스지헬스케어 28 → 16 (-12) (기술 -12 · 이동평균 정렬 약화)\n④ 링크드 26 → 14 (-12) (기술 -7 · 가격 -5)\n⑤ 파인메딕스 24 → 12 (-12) (기술 -7 · 가격 -5 · 이동평균 정렬 약화)\n\n👀 <b>관찰종목 5개</b>\n① 안랩 58점 (외국인 수급 양호 / 심리선 확인)\n② 시큐브 51점 (가격 부담 완화 / 외국인 수급 확인)\n③ HDC 51점 (가격 부담 완화 / 외국인 수급 확인)\n④ 이글루 49점 (재무 안정성 양호 / 추세 전환 확인)\n⑤ 이노테나 48점 (가격 부담 완화 / 수익성 확인)\n\n─────────────\n\nHappyLab Research"
+}
