@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "kind": "daily",
+  "briefing_date": "2026-12-09",
+  "reference_date": "2026-12-08",
+  "score_state": "AVAILABLE",
+  "top5": {
+    "happy_score": [
+      {
+        "rank": 1,
+        "stock_code": "071200",
+        "stock_name": "인피니트헬스케어",
+        "score": 67.0
+      },
+      {
+        "rank": 2,
+        "stock_code": "024950",
+        "stock_name": "삼천리자전거",
+        "score": 66.0
+      },
+      {
+        "rank": 3,
+        "stock_code": "036800",
+        "stock_name": "나이스정보통신",
+        "score": 62.0
+      },
+      {
+        "rank": 4,
+        "stock_code": "096530",
+        "stock_name": "씨젠",
+        "score": 62.0
+      },
+      {
+        "rank": 5,
+        "stock_code": "064400",
+        "stock_name": "LG씨엔에스",
+        "score": 61.0
+      }
+    ],
+    "observation": [
+      {
+        "rank": 1,
+        "stock_code": "069730",
+        "stock_name": "DSR제강",
+        "score": 49.0
+      },
+      {
+        "rank": 2,
+        "stock_code": "007700",
+        "stock_name": "F&F홀딩스",
+        "score": 47.0
+      },
+      {
+        "rank": 3,
+        "stock_code": "161890",
+        "stock_name": "한국콜마",
+        "score": 46.0
+      },
+      {
+        "rank": 4,
+        "stock_code": "036030",
+        "stock_name": "케이티알파",
+        "score": 44.0
+      },
+      {
+        "rank": 5,
+        "stock_code": "328380",
+        "stock_name": "솔트웨어",
+        "score": 43.0
+      }
+    ],
+    "rising": [
+      {
+        "rank": 1,
+        "stock_code": "049480",
+        "stock_name": "오픈베이스",
+        "score": 42.0,
+        "previous_score": 30.0,
+        "score_change": 12.0
+      },
+      {
+        "rank": 2,
+        "stock_code": "293490",
+        "stock_name": "카카오게임즈",
+        "score": 43.0,
+        "previous_score": 32.0,
+        "score_change": 11.0
+      },
+      {
+        "rank": 3,
+        "stock_code": "317120",
+        "stock_name": "라닉스",
+        "score": 11.0,
+        "previous_score": 0.0,
+        "score_change": 11.0
+      },
+      {
+        "rank": 4,
+        "stock_code": "356680",
+        "stock_name": "엑스게이트",
+        "score": 35.0,
+        "previous_score": 25.0,
+        "score_change": 10.0
+      },
+      {
+        "rank": 5,
+        "stock_code": "011330",
+        "stock_name": "유니켐",
+        "score": 32.0,
+        "previous_score": 22.0,
+        "score_change": 10.0
+      }
+    ],
+    "falling": [
+      {
+        "rank": 1,
+        "stock_code": "131090",
+        "stock_name": "시큐브",
+        "score": 37.0,
+        "previous_score": 51.0,
+        "score_change": -14.0
+      },
+      {
+        "rank": 2,
+        "stock_code": "043590",
+        "stock_name": "웰킵스하이텍",
+        "score": 32.0,
+        "previous_score": 45.0,
+        "score_change": -13.0
+      },
+      {
+        "rank": 3,
+        "stock_code": "158430",
+        "stock_name": "아톤",
+        "score": 30.0,
+        "previous_score": 43.0,
+        "score_change": -13.0
+      },
+      {
+        "rank": 4,
+        "stock_code": "333050",
+        "stock_name": "이노테나",
+        "score": 36.0,
+        "previous_score": 48.0,
+        "score_change": -12.0
+      },
+      {
+        "rank": 5,
+        "stock_code": "005320",
+        "stock_name": "온타이드",
+        "score": 31.0,
+        "previous_score": 43.0,
+        "score_change": -12.0
+      }
+    ]
+  },
+  "body_html": "☀️ <b>2026. 12. 09.(수) 모닝 브리핑</b>\n\n<i>📅 기준: 2026. 12. 08.(화) 장 마감</i>\n\n─────────────\n\n㉿ <b>전일 국내시장</b>\n\n◦ <b>KOSPI</b>\n  - 지수 5,328.41p <b>▴</b>104.47p (+2.00%)\n  - 거래대금 150,132억원 <b>▾</b> 6,350억원 (-4.1%)\n\n◦ <b>KOSDAQ</b>\n  - 지수 729.53p <b>▴</b>22.26p (+3.15%)\n  - 거래대금 67,417억원 <b>▾</b> 4,786억원 (-6.6%)\n\n👥 <b>전일 수급</b>\n\n◦ <b>KOSPI</b>\n  - 외국인 -10,579억원\n  - 기관·법인 +12,102억원\n  - 개인 -1,523억원\n\n◦ <b>KOSDAQ</b>\n  - 외국인 -944억원\n  - 기관·법인 +939억원\n  - 개인 +5억원\n\n🌎 <b>밤사이 미국시장</b>\n\n◦ S&P 500 7,257.08p <b>▴</b>34.54p (+0.48%) [기준 2026-12-08]\n◦ NASDAQ 24,026.11p <b>▴</b>200.07p (+0.84%) [기준 2026-12-08]\n◦ DOW 50,738.80p <b>▴</b>318.19p (+0.63%) [기준 2026-12-08]\n◦ SOX 8,933.82p <b>▾</b>58.03p (-0.65%) [기준 2026-12-08]\n\n💵 환율\n\n◦ USD/KRW 1,319.00원 <b>▴</b>6.00원 (+0.46%) [기준 2026-12-08]\n\n🔎 <b>체크포인트</b>\n\n◦ KOSDAQ가 3.15% 상승했습니다. 거래대금은 전일 대비 6.6% 감소했습니다.\n◦ KOSPI 수급에서는 기관·법인은 순매수, 외국인은 순매도를 기록했습니다.\n◦ 미국 주요 지수 중 NASDAQ가 0.84% 상승하며 가장 큰 일간 변동을 보였습니다.\n\n💯 <b>Happy Score</b>\n\n🏆 <b>TOP5</b>\n① 인피니트헬스케어 67점 (재무 안정성 양호 / 외국인 수급 확인)\n② 삼천리자전거 66점 (가격 부담 완화 / 외국인 수급 확인)\n③ 나이스정보통신 62점 (외국인 수급 양호 / 재무 안정성 확인)\n④ 씨젠 62점 (가격 부담 완화 / 추세 전환 확인)\n⑤ LG씨엔에스 61점 (가격 부담 완화 / 외국인 수급 확인)\n\n🟥 상승 TOP5\n① 오픈베이스 30 → 42 (+12) (기술 +7 · 가격 +5 · 이동평균 정렬 개선)\n② 카카오게임즈 32 → 43 (+11) (수급 +10 · 기술 +1 · 외국인 수급 개선)\n③ 라닉스 0 → 11 (+11) (기술 +6 · 가격 +5 · 이동평균 정렬 개선)\n④ 엑스게이트 25 → 35 (+10) (수급 +10 · 외국인 수급 개선)\n⑤ 유니켐 22 → 32 (+10) (기술 +10 · 이동평균 정렬 개선)\n\n🟦 하락 TOP5\n① 시큐브 51 → 37 (-14) (기술 -14 · 이동평균 정렬 약화)\n② 웰킵스하이텍 45 → 32 (-13) (기술 -8 · 가격 -5 · 이동평균 정렬 약화)\n③ 아톤 43 → 30 (-13) (가격 -10 · 기술 -3)\n④ 이노테나 48 → 36 (-12) (기술 -7 · 가격 -5)\n⑤ 온타이드 43 → 31 (-12) (기술 -7 · 가격 -5 · 이동평균 정렬 약화)\n\n👀 <b>관찰종목 5개</b>\n① DSR제강 49점 (가격 부담 완화 / 외국인 수급 확인)\n② F&amp;F홀딩스 47점 (가격 부담 완화 / 외국인 수급 확인)\n③ 한국콜마 46점 (유보율 양호 / 추세 전환 확인)\n④ 케이티알파 44점 (가격 부담 완화 / 외국인 수급 확인)\n⑤ 솔트웨어 43점 (가격 부담 완화 / 외국인 수급 확인)\n\n─────────────\n\nHappyLab Research"
+}
