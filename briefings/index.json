@@ -3,6 +3,13 @@
   "briefings": [
     {
       "kind": "daily",
+      "briefing_date": "2026-12-10",
+      "reference_date": "2026-12-09",
+      "score_state": "AVAILABLE",
+      "path": "briefings/daily/2026-12-10.json"
+    },
+    {
+      "kind": "daily",
       "briefing_date": "2026-12-09",
       "reference_date": "2026-12-08",
       "score_state": "AVAILABLE",
