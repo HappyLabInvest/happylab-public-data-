@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "kind": "daily",
+  "briefing_date": "2026-12-12",
+  "reference_date": "2026-12-11",
+  "score_state": "AVAILABLE",
+  "top5": {
+    "happy_score": [
+      {
+        "rank": 1,
+        "stock_code": "356860",
+        "stock_name": "티엘비",
+        "score": 75.0
+      },
+      {
+        "rank": 2,
+        "stock_code": "024950",
+        "stock_name": "삼천리자전거",
+        "score": 66.0
+      },
+      {
+        "rank": 3,
+        "stock_code": "071200",
+        "stock_name": "인피니트헬스케어",
+        "score": 64.0
+      },
+      {
+        "rank": 4,
+        "stock_code": "219130",
+        "stock_name": "타이거일렉",
+        "score": 63.0
+      },
+      {
+        "rank": 5,
+        "stock_code": "064400",
+        "stock_name": "LG씨엔에스",
+        "score": 63.0
+      }
+    ],
+    "observation": [
+      {
+        "rank": 1,
+        "stock_code": "009160",
+        "stock_name": "SIMPAC",
+        "score": 50.0
+      },
+      {
+        "rank": 2,
+        "stock_code": "020710",
+        "stock_name": "시공테크",
+        "score": 49.0
+      },
+      {
+        "rank": 3,
+        "stock_code": "043370",
+        "stock_name": "피에이치에이",
+        "score": 47.0
+      },
+      {
+        "rank": 4,
+        "stock_code": "004430",
+        "stock_name": "송원산업",
+        "score": 39.0
+      },
+      {
+        "rank": 5,
+        "stock_code": "017480",
+        "stock_name": "삼현철강",
+        "score": 38.0
+      }
+    ],
+    "rising": [
+      {
+        "rank": 1,
+        "stock_code": "300720",
+        "stock_name": "한일시멘트",
+        "score": 39.0,
+        "previous_score": 25.0,
+        "score_change": 14.0
+      },
+      {
+        "rank": 2,
+        "stock_code": "036540",
+        "stock_name": "SFA반도체",
+        "score": 43.0,
+        "previous_score": 30.0,
+        "score_change": 13.0
+      },
+      {
+        "rank": 3,
+        "stock_code": "318160",
+        "stock_name": "셀바이오휴먼텍",
+        "score": 56.0,
+        "previous_score": 44.0,
+        "score_change": 12.0
+      },
+      {
+        "rank": 4,
+        "stock_code": "000180",
+        "stock_name": "성창기업지주",
+        "score": 32.0,
+        "previous_score": 20.0,
+        "score_change": 12.0
+      },
+      {
+        "rank": 5,
+        "stock_code": "258790",
+        "stock_name": "소프트캠프",
+        "score": 46.0,
+        "previous_score": 35.0,
+        "score_change": 11.0
+      }
+    ],
+    "falling": [
+      {
+        "rank": 1,
+        "stock_code": "330730",
+        "stock_name": "스톤브릿지벤처스",
+        "score": 32.0,
+        "previous_score": 45.0,
+        "score_change": -13.0
+      },
+      {
+        "rank": 2,
+        "stock_code": "009240",
+        "stock_name": "한샘",
+        "score": 16.0,
+        "previous_score": 28.0,
+        "score_change": -12.0
+      },
+      {
+        "rank": 3,
+        "stock_code": "036800",
+        "stock_name": "나이스정보통신",
+        "score": 51.0,
+        "previous_score": 62.0,
+        "score_change": -11.0
+      },
+      {
+        "rank": 4,
+        "stock_code": "025320",
+        "stock_name": "시노펙스",
+        "score": 9.0,
+        "previous_score": 19.0,
+        "score_change": -10.0
+      },
+      {
+        "rank": 5,
+        "stock_code": "019210",
+        "stock_name": "와이지-원",
+        "score": 27.0,
+        "previous_score": 36.0,
+        "score_change": -9.0
+      }
+    ]
+  },
+  "body_html": "☀️ <b>2026. 12. 12.(토) 모닝 브리핑</b>\n\n<i>📅 기준: 2026. 12. 11.(금) 장 마감</i>\n\n─────────────\n\n㉿ <b>전일 국내시장</b>\n\n◦ <b>KOSPI</b>\n  - 지수 5,064.32p <b>▾</b>286.77p (-5.36%)\n  - 거래대금 152,329억원 <b>▾</b> 54,192억원 (-26.2%)\n\n◦ <b>KOSDAQ</b>\n  - 지수 707.88p <b>▾</b>25.90p (-3.53%)\n  - 거래대금 78,964억원 <b>▾</b> 22,645억원 (-22.3%)\n\n👥 <b>전일 수급</b>\n\n◦ <b>KOSPI</b>\n  - 외국인 -26,599억원\n  - 기관·법인 +3,507억원\n  - 개인 +23,093억원\n\n◦ <b>KOSDAQ</b>\n  - 외국인 -2,319억원\n  - 기관·법인 -1,473억원\n  - 개인 +3,792억원\n\n🌎 <b>밤사이 미국시장</b>\n\n◦ S&P 500 7,066.17p <b>▴</b>19.60p (+0.28%) [기준 2026-12-11]\n◦ NASDAQ 23,587.96p <b>▴</b>253.62p (+1.09%) [기준 2026-12-11]\n◦ DOW 48,993.88p <b>▾</b>154.71p (-0.31%) [기준 2026-12-11]\n◦ SOX 9,167.84p <b>▴</b>372.89p (+4.24%) [기준 2026-12-11]\n\n💵 환율\n\n◦ USD/KRW 1,327.00원 <b>▾</b>4.50원 (-0.34%) [기준 2026-12-11]\n\n🔎 <b>체크포인트</b>\n\n◦ KOSPI 거래대금이 직전 거래일보다 26.2% 감소했습니다.\n◦ KOSPI가 5.36% 하락했습니다. 거래대금은 전일 대비 26.2% 감소했습니다.\n◦ KOSPI 수급에서는 외국인은 순매도, 개인은 순매수를 기록했습니다.\n\n💯 <b>Happy Score</b>\n\n🏆 <b>TOP5</b>\n① 티엘비 75점 (가격 부담 완화 / 상승 모멘텀 확인)\n② 삼천리자전거 66점 (가격 부담 완화 / 외국인 수급 확인)\n③ 인피니트헬스케어 64점 (가격 부담 완화 / 추세 전환 확인)\n④ 타이거일렉 63점 (가격 부담 완화 / 외국인 수급 확인)\n⑤ LG씨엔에스 63점 (가격 부담 완화 / 심리선 확인)\n\n🟥 상승 TOP5\n① 한일시멘트 25 → 39 (+14) (기술 +9 · 가격 +5 · 이동평균 정렬 개선)\n② SFA반도체 30 → 43 (+13) (수급 +10 · 기술 +3 · 기관 수급 개선)\n③ 셀바이오휴먼텍 44 → 56 (+12) (기술 +7 · 가격 +5 · 이동평균 정렬 개선)\n④ 성창기업지주 20 → 32 (+12) (기술 +7 · 가격 +5 · 이동평균 정렬 개선)\n⑤ 소프트캠프 35 → 46 (+11) (기술 +6 · 가격 +5 · 이동평균 정렬 개선)\n\n🟦 하락 TOP5\n① 스톤브릿지벤처스 45 → 32 (-13) (기술 -8 · 가격 -5)\n② 한샘 28 → 16 (-12) (기술 -12 · 이동평균 정렬 약화)\n③ 나이스정보통신 62 → 51 (-11) (수급 -10 · 기술 -1 · 외국인 수급 약화)\n④ 시노펙스 19 → 9 (-10) (가격 -5 · 기술 -5)\n⑤ 와이지-원 36 → 27 (-9) (기술 -9 · 가격 +5 · 수급 -5 · 이동평균 정렬 약화)\n\n👀 <b>관찰종목 5개</b>\n① SIMPAC 50점 (재무 안정성 양호 / 외국인 수급 확인)\n② 시공테크 49점 (가격 부담 완화 / 외국인 수급 확인)\n③ 피에이치에이 47점 (가격 부담 완화 / 외국인 수급 확인)\n④ 송원산업 39점 (가격 부담 완화 / 외국인 수급 확인)\n⑤ 삼현철강 38점 (가격 부담 완화 / 외국인 수급 확인)\n\n─────────────\n\nHappyLab Research"
+}
