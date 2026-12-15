@@ -2,6 +2,13 @@
   "schema_version": 1,
   "briefings": [
     {
+      "kind": "daily",
+      "briefing_date": "2026-12-15",
+      "reference_date": "2026-12-14",
+      "score_state": "AVAILABLE",
+      "path": "briefings/daily/2026-12-15.json"
+    },
+    {
       "kind": "weekly",
       "briefing_date": "2026-12-14",
       "period_start": "2026-12-07",
