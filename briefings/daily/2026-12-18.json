@@ -1,0 +1,127 @@
+{
+  "schema_version": 1,
+  "kind": "daily",
+  "briefing_date": "2026-12-18",
+  "reference_date": "2026-12-17",
+  "score_state": "AVAILABLE",
+  "top5": {
+    "happy_score": [
+      {
+        "rank": 1,
+        "stock_code": "356860",
+        "stock_name": "티엘비",
+        "score": 73.0
+      },
+      {
+        "rank": 2,
+        "stock_code": "064400",
+        "stock_name": "LG씨엔에스",
+        "score": 65.0
+      },
+      {
+        "rank": 3,
+        "stock_code": "219130",
+        "stock_name": "타이거일렉",
+        "score": 64.0
+      },
+      {
+        "rank": 4,
+        "stock_code": "041510",
+        "stock_name": "에스엠",
+        "score": 63.0
+      },
+      {
+        "rank": 5,
+        "stock_code": "128940",
+        "stock_name": "한미약품",
+        "score": 62.0
+      }
+    ],
+    "observation": [],
+    "rising": [
+      {
+        "rank": 1,
+        "stock_code": "181710",
+        "stock_name": "NHN",
+        "score": 60.0,
+        "previous_score": 44.0,
+        "score_change": 16.0
+      },
+      {
+        "rank": 2,
+        "stock_code": "203650",
+        "stock_name": "드림시큐리티",
+        "score": 44.0,
+        "previous_score": 32.0,
+        "score_change": 12.0
+      },
+      {
+        "rank": 3,
+        "stock_code": "002070",
+        "stock_name": "비비안",
+        "score": 13.0,
+        "previous_score": 1.0,
+        "score_change": 12.0
+      },
+      {
+        "rank": 4,
+        "stock_code": "004700",
+        "stock_name": "조광피혁",
+        "score": 54.0,
+        "previous_score": 44.0,
+        "score_change": 10.0
+      },
+      {
+        "rank": 5,
+        "stock_code": "025770",
+        "stock_name": "한국정보통신",
+        "score": 53.0,
+        "previous_score": 43.0,
+        "score_change": 10.0
+      }
+    ],
+    "falling": [
+      {
+        "rank": 1,
+        "stock_code": "000700",
+        "stock_name": "유수홀딩스",
+        "score": 23.0,
+        "previous_score": 35.0,
+        "score_change": -12.0
+      },
+      {
+        "rank": 2,
+        "stock_code": "318020",
+        "stock_name": "포인트모바일",
+        "score": 32.0,
+        "previous_score": 43.0,
+        "score_change": -11.0
+      },
+      {
+        "rank": 3,
+        "stock_code": "115440",
+        "stock_name": "우리넷",
+        "score": 26.0,
+        "previous_score": 36.0,
+        "score_change": -10.0
+      },
+      {
+        "rank": 4,
+        "stock_code": "023790",
+        "stock_name": "동일스틸럭스",
+        "score": 4.0,
+        "previous_score": 14.0,
+        "score_change": -10.0
+      },
+      {
+        "rank": 5,
+        "stock_code": "118990",
+        "stock_name": "모트렉스",
+        "score": 18.0,
+        "previous_score": 27.0,
+        "score_change": -9.0
+      }
+    ]
+  },
+  "body_html": "☀️ <b>2026. 12. 18.(금) 모닝 브리핑</b>\n\n<i>📅 기준: 2026. 12. 17.(목) 장 마감</i>\n\n─────────────\n\n㉿ <b>전일 국내시장</b>\n\n◦ <b>KOSPI</b>\n  - 지수 5,153.66p <b>▴</b>113.97p (+2.26%)\n  - 거래대금 137,382억원 <b>▾</b> 13,152억원 (-8.7%)\n\n◦ <b>KOSDAQ</b>\n  - 지수 743.46p <b>▴</b>10.94p (+1.49%)\n  - 거래대금 75,371억원 <b>▾</b> 2,216억원 (-2.9%)\n\n👥 <b>전일 수급</b>\n\n◦ <b>KOSPI</b>\n  - 외국인 -4,259억원\n  - 기관·법인 +8,714억원\n  - 개인 -4,455억원\n\n◦ <b>KOSDAQ</b>\n  - 외국인 +656억원\n  - 기관·법인 +794억원\n  - 개인 -1,449억원\n\n🌎 <b>밤사이 미국시장</b>\n\n◦ S&P 500 7,196.60p <b>▴</b>222.52p (+3.19%) [기준 2026-12-17]\n◦ NASDAQ 24,420.18p <b>▴</b>971.68p (+4.14%) [기준 2026-12-17]\n◦ DOW 48,973.79p <b>▴</b>1,057.37p (+2.21%) [기준 2026-12-17]\n◦ SOX 10,180.03p <b>▴</b>810.10p (+8.65%) [기준 2026-12-17]\n\n💵 환율\n\n◦ USD/KRW 1,341.30원 <b>▾</b>15.20원 (-1.12%) [기준 2026-12-17]\n\n🔎 <b>체크포인트</b>\n\n◦ KOSPI가 2.26% 상승했습니다. 거래대금은 전일 대비 8.7% 감소했습니다.\n◦ KOSPI 수급에서는 기관·법인은 순매수, 개인은 순매도를 기록했습니다.\n◦ 미국 주요 지수 중 SOX가 8.65% 상승하며 가장 큰 일간 변동을 보였습니다.\n\n💯 <b>Happy Score</b>\n\n🏆 <b>TOP5</b>\n① 티엘비 73점 (가격 부담 완화 / 추세 전환 확인)\n② LG씨엔에스 65점 (가격 부담 완화 / 외국인 수급 확인)\n③ 타이거일렉 64점 (가격 부담 완화 / 외국인 수급 확인)\n④ 에스엠 63점 (가격 부담 완화 / 외국인 수급 확인)\n⑤ 한미약품 62점 (가격 부담 완화 / 외국인 수급 확인)\n\n🟥 상승 TOP5\n① NHN 44 → 60 (+16) (기술 +6 · 가격 +5 · 수급 +5 · 이동평균 정렬 개선)\n② 드림시큐리티 32 → 44 (+12) (수급 +10 · 기술 +2 · 기관 수급 개선)\n③ 비비안 1 → 13 (+12) (기술 +12 · 이동평균 정렬 개선)\n④ 조광피혁 44 → 54 (+10) (가격 +5 · 수급 +5 · 기관 수급 개선)\n⑤ 한국정보통신 43 → 53 (+10) (가격 +5 · 기술 +5)\n\n🟦 하락 TOP5\n① 유수홀딩스 35 → 23 (-12) (기술 -12 · 이동평균 정렬 약화)\n② 포인트모바일 43 → 32 (-11) (기술 -6 · 가격 -5)\n③ 우리넷 36 → 26 (-10) (수급 -10 · 외국인 수급 약화)\n④ 동일스틸럭스 14 → 4 (-10) (기술 -10 · 이동평균 정렬 약화)\n⑤ 모트렉스 27 → 18 (-9) (기술 -9)\n\n─────────────\n\nHappyLab Research"
+}
